@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Cinzel:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Wix+Madefor+Display:wght@400..800&family=Wix+Madefor+Text:ital,wght@0,400..800;1,400..800&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+/* @custom-variant dark (&:where(.dark, .dark *)); */
+@theme {
+  --font-caption: "Cinzel", "serif";
+  --font-paragraph: "Wix Madefor Display", sans-serif;
+  --font-box: "Wix Madefor Text", sans-serif;
+  --color-main:rgb(66, 60, 57);
+  --color-second:rgb(113, 109, 107);
+  --color-third:rgb(48, 54, 44);
+  --color-navbar:rgb(66, 74, 61);
+  --color-hover:rgb( 173, 99, 67);
+  --color-fourth:#716D6B;
+}
+
+.container {
+  @apply w-3/4 mx-auto;
+}
+.btn {
+  @apply border-0;
+}
+.row {
+  @apply flex flex-wrap;
+}
+.active{
+  color: var(--color-hover);
+}
