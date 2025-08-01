@@ -7,12 +7,12 @@ import Layout from "./Pages/Layout/Layout";
 import Products from "./Pages/Products/Products";
 import About from "./Pages/About/About";
 import Error from "./Pages/Error/Error";
+import ViewDetails from "./Pages/ViewDetails/ViewDetails";
 import BestSeller from "./Pages/BestSeller/BestSeller";
 import DisplayBestSeller from "./Pages/DisplayBestSeller/DisplayBestSeller";
 import AllProducts from "./Pages/AllProducts/AllProducts";
 import Context from "./Services/Context/Context";
 import ContextProvider from "./Services/Context/Context";
-import ViewDetails from "./Pages/Viewdetails/Viewdetails";
 import Home from "./Pages/Home/Home";
 
 function App() {
