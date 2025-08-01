@@ -64,6 +64,7 @@ npm run build
 The build artifacts will be stored in the `dist/` directory.
 
 ## Project Structure
+```
 ├── public/              # Public assets
 ├── src/                 # Source files
 │   ├── assets/          # Static assets
@@ -80,8 +81,7 @@ The build artifacts will be stored in the `dist/` directory.
 ├── package.json         # Project dependencies and scripts
 ├── README.md            # Project documentation
 └── vite.config.js       # Vite configuration
-
-
+```
 ## License
 MIT
 
